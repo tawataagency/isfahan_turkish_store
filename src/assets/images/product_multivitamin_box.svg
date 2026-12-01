@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" fill="none">
+  <rect width="600" height="600" fill="#F5F6F4"/>
+  <ellipse cx="300" cy="496" rx="152" ry="20" fill="#0F172A" fill-opacity="0.08"/>
+  <defs>
+    <linearGradient id="pharmaBox" x1="140" y1="110" x2="360" y2="480" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#E2E8F0"/>
+    </linearGradient>
+    <linearGradient id="pharmaTeal" x1="140" y1="220" x2="360" y2="480" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0F766E"/>
+      <stop offset="100%" stop-color="#115E59"/>
+    </linearGradient>
+  </defs>
+  <!-- Pharmacy Outer Box -->
+  <rect x="136" y="114" width="218" height="366" rx="22" fill="url(#pharmaBox)" stroke="#CBD5E1" stroke-width="2"/>
+  <path d="M136 320C210 296 286 346 354 314V458C354 470 344 480 332 480H158C146 480 136 470 136 458V320Z" fill="url(#pharmaTeal)"/>
+  <!-- Clean Medical Cross Mark -->
+  <rect x="235" y="158" width="20" height="56" rx="5" fill="#0F766E"/>
+  <rect x="217" y="176" width="56" height="20" rx="5" fill="#0F766E"/>
+  <!-- Minimalist Box Lines -->
+  <rect x="172" y="246" width="146" height="12" rx="6" fill="#334155" fill-opacity="0.75"/>
+  <rect x="192" y="270" width="106" height="8" rx="4" fill="#64748B" fill-opacity="0.5"/>
+  <rect x="172" y="382" width="110" height="10" rx="5" fill="#FFFFFF" fill-opacity="0.8"/>
+  <rect x="172" y="404" width="76" height="8" rx="4" fill="#99F6E4" fill-opacity="0.7"/>
+  <!-- Companion White Bottle -->
+  <rect x="336" y="216" width="134" height="264" rx="24" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="2"/>
+  <rect x="354" y="178" width="98" height="38" rx="10" fill="#0F766E"/>
+  <rect x="337" y="282" width="132" height="114" fill="#F0FDFA"/>
+  <rect x="364" y="316" width="78" height="10" rx="5" fill="#0F766E"/>
+  <rect x="374" y="338" width="58" height="8" rx="4" fill="#64748B" fill-opacity="0.5"/>
+</svg>

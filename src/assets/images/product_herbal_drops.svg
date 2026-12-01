@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" fill="none">
+  <rect width="600" height="600" fill="#F5F6F4"/>
+  <ellipse cx="300" cy="500" rx="115" ry="18" fill="#0F172A" fill-opacity="0.09"/>
+  <defs>
+    <linearGradient id="amberGlass" x1="205" y1="190" x2="395" y2="490" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#B45309"/>
+      <stop offset="45%" stop-color="#92400E"/>
+      <stop offset="100%" stop-color="#451A03"/>
+    </linearGradient>
+    <linearGradient id="pipetteCap" x1="255" y1="74" x2="345" y2="178" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#3F3F46"/>
+      <stop offset="100%" stop-color="#18181B"/>
+    </linearGradient>
+  </defs>
+  <!-- Rubber Dropper Bulb & Collar -->
+  <rect x="274" y="72" width="52" height="68" rx="26" fill="url(#pipetteCap)"/>
+  <rect x="250" y="132" width="100" height="46" rx="10" fill="#27272A"/>
+  <rect x="256" y="140" width="88" height="4" rx="2" fill="#FFFFFF" fill-opacity="0.2"/>
+  <!-- Bottle Shoulder & Amber Glass Body -->
+  <path d="M258 178H342L388 228C394 235 396 244 396 254V462C396 478 383 490 368 490H232C217 490 204 478 204 462V254C204 244 206 235 212 228L258 178Z" fill="url(#amberGlass)"/>
+  <!-- Glass Highlight -->
+  <rect x="220" y="248" width="14" height="218" rx="7" fill="#FDE68A" fill-opacity="0.24"/>
+  <!-- Pharmacy Label -->
+  <rect x="218" y="274" width="164" height="164" rx="12" fill="#FAF8F5"/>
+  <rect x="218" y="274" width="164" height="22" rx="4" fill="#365314"/>
+  <!-- Leaf Icon on Label -->
+  <path d="M300 318C316 318 326 330 324 344C310 346 298 336 300 318Z" fill="#4D7C0F"/>
+  <path d="M300 318C284 322 276 334 280 346C292 346 300 336 300 318Z" fill="#65A30D"/>
+  <rect x="248" y="366" width="104" height="10" rx="5" fill="#1C1917"/>
+  <rect x="262" y="386" width="76" height="7" rx="3.5" fill="#78716C"/>
+  <rect x="272" y="408" width="56" height="12" rx="6" fill="#ECFCCB"/>
+</svg>

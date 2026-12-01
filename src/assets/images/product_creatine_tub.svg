@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" fill="none">
+  <rect width="600" height="600" fill="#F5F6F4"/>
+  <ellipse cx="300" cy="492" rx="138" ry="22" fill="#0F172A" fill-opacity="0.08"/>
+  <defs>
+    <linearGradient id="tubBody" x1="165" y1="160" x2="435" y2="480" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="65%" stop-color="#F1F5F9"/>
+      <stop offset="100%" stop-color="#CBD5E1"/>
+    </linearGradient>
+    <linearGradient id="capNavy" x1="180" y1="100" x2="420" y2="175" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#1E3A8A"/>
+      <stop offset="50%" stop-color="#172554"/>
+      <stop offset="100%" stop-color="#0F172A"/>
+    </linearGradient>
+    <linearGradient id="bandBlue" x1="165" y1="250" x2="435" y2="390" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#1D4ED8"/>
+      <stop offset="100%" stop-color="#1E3A8A"/>
+    </linearGradient>
+  </defs>
+  <!-- Screw Cap -->
+  <rect x="184" y="102" width="232" height="58" rx="16" fill="url(#capNavy)"/>
+  <rect x="200" y="114" width="8" height="34" rx="4" fill="#FFFFFF" fill-opacity="0.14"/>
+  <rect x="220" y="114" width="8" height="34" rx="4" fill="#FFFFFF" fill-opacity="0.14"/>
+  <rect x="240" y="114" width="8" height="34" rx="4" fill="#FFFFFF" fill-opacity="0.14"/>
+  <rect x="352" y="114" width="8" height="34" rx="4" fill="#FFFFFF" fill-opacity="0.14"/>
+  <rect x="372" y="114" width="8" height="34" rx="4" fill="#FFFFFF" fill-opacity="0.14"/>
+  <rect x="392" y="114" width="8" height="34" rx="4" fill="#FFFFFF" fill-opacity="0.14"/>
+  <!-- Neck Collar -->
+  <rect x="198" y="156" width="204" height="18" rx="6" fill="#CBD5E1"/>
+  <!-- Main Cylindrical Container -->
+  <rect x="166" y="172" width="268" height="312" rx="32" fill="url(#tubBody)" stroke="#CBD5E1" stroke-width="2"/>
+  <!-- Clean Label Band -->
+  <rect x="167" y="232" width="266" height="168" fill="url(#bandBlue)"/>
+  <!-- Graphic Accent Bars -->
+  <rect x="202" y="264" width="112" height="14" rx="7" fill="#FFFFFF" fill-opacity="0.9"/>
+  <rect x="202" y="290" width="170" height="8" rx="4" fill="#93C5FD" fill-opacity="0.7"/>
+  <rect x="202" y="346" width="82" height="22" rx="6" fill="#FFFFFF" fill-opacity="0.18"/>
+  <circle cx="380" cy="284" r="24" fill="#FFFFFF" fill-opacity="0.16" stroke="#FFFFFF" stroke-opacity="0.45" stroke-width="2"/>
+  <path d="M370 284L377 291L392 276" stroke="#FFFFFF" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Specular Highlight -->
+  <rect x="184" y="188" width="14" height="278" rx="7" fill="#FFFFFF" fill-opacity="0.6"/>
+</svg>
